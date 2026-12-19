@@ -11,3 +11,4 @@ jobs:
         with:
           go-version: stable
       - run: go run .
+      - run: go test -v -count=1 .
